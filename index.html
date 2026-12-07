@@ -1,0 +1,602 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <!-- =====================================
+       BASIC SEO
+  ====================================== -->
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>SHOP | ZISTWAR.</title>
+
+  <meta
+    name="description"
+    content="Visit the ZISTWAR shop in your location. Select South Africa, Réunion Island, Madagascar or Seychelles to explore your dedicated shop."
+  >
+
+  <meta name="author" content="ZISTWAR">
+
+  <meta
+    name="robots"
+    content="index, follow, max-image-preview:large"
+  >
+
+  <meta name="theme-color" content="#ffffff">
+
+  <meta name="color-scheme" content="light">
+
+  <link
+    rel="canonical"
+    href="https://zistwar.com/shop/"
+  >
+
+  <!-- =====================================
+       FAVICONS
+  ====================================== -->
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+
+  <link
+    rel="icon"
+    type="image/png"
+    sizes="32x32"
+    href="/favicon-32x32.png"
+  >
+
+  <link
+    rel="apple-touch-icon"
+    href="/apple-touch-icon.png"
+  >
+
+  <!-- =====================================
+       OPEN GRAPH
+  ====================================== -->
+
+  <meta property="og:type" content="website">
+
+  <meta property="og:site_name" content="ZISTWAR">
+
+  <meta
+    property="og:title"
+    content="SHOP | ZISTWAR."
+  >
+
+  <meta
+    property="og:description"
+    content="Explore the ZISTWAR shop. Choose your location to visit your dedicated shop."
+  >
+
+  <meta
+    property="og:url"
+    content="https://zistwar.com/shop/"
+  >
+
+  <meta property="og:locale" content="en_US">
+
+  <!-- =====================================
+       TWITTER / X
+  ====================================== -->
+
+  <meta name="twitter:card" content="summary">
+
+  <meta
+    name="twitter:title"
+    content="SHOP | ZISTWAR."
+  >
+
+  <meta
+    name="twitter:description"
+    content="Explore the ZISTWAR shop in your location."
+  >
+
+  <!-- =====================================
+       STRUCTURED DATA
+  ====================================== -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://zistwar.com/#organization",
+    "name": "ZISTWAR",
+    "url": "https://zistwar.com/"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://zistwar.com/shop/#webpage",
+    "name": "SHOP | ZISTWAR.",
+    "url": "https://zistwar.com/shop/",
+    "description": "Choose your location to visit the dedicated ZISTWAR shop.",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://zistwar.com/#website",
+      "name": "ZISTWAR",
+      "url": "https://zistwar.com/"
+    },
+    "about": {
+      "@id": "https://zistwar.com/#organization"
+    },
+    "inLanguage": "en"
+  }
+  </script>
+
+  <!-- =====================================
+       DESIGN
+  ====================================== -->
+
+  <style>
+
+    /* RESET */
+
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+
+      background: #ffffff;
+      color: #202020;
+
+      font-family: Arial, Helvetica, sans-serif;
+
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+
+    /* =====================================
+       HEADER
+    ====================================== */
+
+    .header {
+      width: 100%;
+
+      padding: 30px 5%;
+
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+
+      align-items: start;
+
+      background: #ffffff;
+    }
+
+
+    /* ZISTWAR WORDMARK */
+
+    .logo {
+      grid-column: 1;
+      justify-self: start;
+
+      font-family:
+        "Bodoni MT",
+        "Didot",
+        "Times New Roman",
+        Georgia,
+        serif;
+
+      font-size: 38px;
+      font-weight: 600;
+      letter-spacing: -2.5px;
+
+      line-height: 1;
+
+      color: #202020;
+    }
+
+
+    /* CENTRED SHOP ICON */
+
+    .shop-heading {
+      grid-column: 2;
+      justify-self: center;
+
+      display: flex;
+      flex-direction: column;
+
+      align-items: center;
+
+      gap: 8px;
+    }
+
+    .shop-heading svg {
+      width: 23px;
+      height: 23px;
+
+      fill: none;
+      stroke: #292929;
+
+      stroke-width: 1.4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .shop-heading span {
+      font-size: 11px;
+      font-weight: 500;
+
+      letter-spacing: 1.5px;
+
+      color: #292929;
+    }
+
+
+    /* =====================================
+       MAIN CONTENT
+    ====================================== */
+
+    main {
+      width: 100%;
+      flex: 1;
+
+      display: flex;
+      flex-direction: column;
+
+      align-items: center;
+      justify-content: center;
+
+      padding: 50px 6%;
+    }
+
+
+    /* COUNTRY GRID */
+
+    .countries {
+      width: 100%;
+      max-width: 720px;
+
+      display: grid;
+
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+
+      gap: 32px 24px;
+    }
+
+
+    /* COUNTRY LINK */
+
+    .country {
+      min-height: 145px;
+
+      display: flex;
+      flex-direction: column;
+
+      align-items: center;
+      justify-content: center;
+
+      gap: 15px;
+
+      text-align: center;
+
+      color: #252525;
+
+      transition: opacity 0.25s ease;
+    }
+
+    .country:hover {
+      opacity: 0.55;
+    }
+
+
+    /* COUNTRY FLAG */
+
+    .flag {
+      font-size: 36px;
+
+      line-height: 1;
+
+      display: block;
+    }
+
+
+    /* COUNTRY NAME */
+
+    .country-name {
+      font-size: 13px;
+
+      font-weight: 500;
+
+      letter-spacing: 1.3px;
+
+      line-height: 1.5;
+    }
+
+
+    /* =====================================
+       FOOTER
+    ====================================== */
+
+    footer {
+      width: 100%;
+
+      padding: 24px 20px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      background: #ffffff;
+    }
+
+    footer p {
+      font-size: 11px;
+
+      font-weight: 400;
+
+      letter-spacing: 1px;
+
+      color: #999999;
+    }
+
+
+    /* =====================================
+       ACCESSIBILITY
+    ====================================== */
+
+    a:focus-visible {
+      outline: 2px solid #333333;
+      outline-offset: 6px;
+    }
+
+
+    /* =====================================
+       MOBILE
+    ====================================== */
+
+    @media (max-width: 600px) {
+
+      .header {
+        padding: 24px 6%;
+      }
+
+      .logo {
+        font-size: 33px;
+      }
+
+      .shop-heading svg {
+        width: 21px;
+        height: 21px;
+      }
+
+      .shop-heading span {
+        font-size: 10px;
+      }
+
+      main {
+        padding: 35px 6%;
+      }
+
+      .countries {
+        gap: 18px 10px;
+      }
+
+      .country {
+        min-height: 125px;
+        gap: 13px;
+      }
+
+      .flag {
+        font-size: 32px;
+      }
+
+      .country-name {
+        font-size: 11px;
+        letter-spacing: 1px;
+      }
+
+      footer {
+        padding: 22px;
+      }
+
+    }
+
+
+    /* SMALL MOBILE */
+
+    @media (max-width: 360px) {
+
+      .logo {
+        font-size: 29px;
+      }
+
+      .country-name {
+        font-size: 10px;
+      }
+
+    }
+
+
+    /* REDUCED MOTION */
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+
+<body>
+
+
+  <!-- =====================================
+       HEADER
+  ====================================== -->
+
+  <header class="header">
+
+    <!-- TOP LEFT: ORIGINAL WORDMARK -->
+
+    <a
+      href="/"
+      class="logo"
+      aria-label="ZISTWAR homepage"
+    >
+      ZISTWAR.
+    </a>
+
+
+    <!-- TOP CENTRE: SHOP ICON -->
+
+    <div class="shop-heading">
+
+      <svg
+        viewBox="0 0 24 24"
+        aria-hidden="true"
+      >
+        <path d="M5 8h14l1 13H4L5 8Z"></path>
+
+        <path d="M9 9V6a3 3 0 0 1 6 0v3"></path>
+
+      </svg>
+
+      <span>SHOP</span>
+
+    </div>
+
+  </header>
+
+
+
+  <!-- =====================================
+       COUNTRY DESTINATIONS
+  ====================================== -->
+
+  <main>
+
+    <nav
+      class="countries"
+      aria-label="Choose your shop location"
+    >
+
+
+      <!-- SOUTH AFRICA -->
+
+      <a
+        class="country"
+        href="https://southafrica.zistwar.com/"
+        aria-label="Visit ZISTWAR South Africa shop"
+      >
+
+        <span class="flag" aria-hidden="true">
+          🇿🇦
+        </span>
+
+        <span class="country-name">
+          SOUTH AFRICA
+        </span>
+
+      </a>
+
+
+
+      <!-- RÉUNION ISLAND -->
+
+      <a
+        class="country"
+        href="https://reunionisland.zistwar.com/"
+        aria-label="Visit ZISTWAR Réunion Island shop"
+      >
+
+        <span class="flag" aria-hidden="true">
+          🇷🇪
+        </span>
+
+        <span class="country-name">
+          RÉUNION ISLAND
+        </span>
+
+      </a>
+
+
+
+      <!-- MADAGASCAR -->
+
+      <a
+        class="country"
+        href="https://madagascar.zistwar.com/"
+        aria-label="Visit ZISTWAR Madagascar shop"
+      >
+
+        <span class="flag" aria-hidden="true">
+          🇲🇬
+        </span>
+
+        <span class="country-name">
+          MADAGASCAR
+        </span>
+
+      </a>
+
+
+
+      <!-- SEYCHELLES -->
+
+      <a
+        class="country"
+        href="https://seychelles.zistwar.com/"
+        aria-label="Visit ZISTWAR Seychelles shop"
+      >
+
+        <span class="flag" aria-hidden="true">
+          🇸🇨
+        </span>
+
+        <span class="country-name">
+          SEYCHELLES
+        </span>
+
+      </a>
+
+
+    </nav>
+
+  </main>
+
+
+
+  <!-- =====================================
+       FOOTER
+  ====================================== -->
+
+  <footer>
+
+    <p>© 2026 ZISTWAR</p>
+
+  </footer>
+
+
+</body>
+
+</html>
